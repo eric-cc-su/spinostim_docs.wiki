@@ -1,0 +1,1 @@
+This wiki page and its subpages are meant to act as the effective user guide for the graphical user interface of Spinostim.
