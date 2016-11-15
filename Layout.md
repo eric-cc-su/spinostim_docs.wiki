@@ -1,1 +1,3 @@
-This wiki page and its subpages are meant to act as the effective user guide for the graphical user interface of Spinostim.
+Screenshot of entire GUI screen goes here, add labels to each design element and have legend down below screenshot. (e.g. a. electrode button)
+
+This will only contain the screenshot and brief summaries of each GUI element
