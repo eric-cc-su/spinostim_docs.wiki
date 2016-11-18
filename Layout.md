@@ -7,7 +7,7 @@ Shown below is the default screen when first opening the GUI. This same screen a
 
 ## GUI In Use
 
-The image below shows the GUI in use. Each group of buttons or settings are in a colored box which is shown by the [legend](Layout#Legend). 
+The image below shows the GUI in use. Each group of buttons or settings are in a colored box which is shown by the [legend](Layout#legend). 
 
 - **Group Buttons:** These are the buttons that determine what groups are considered enabled(White), disabled(White but not clickable) or active(Green). One group corresponds to one pulse configuration that is going to be sent out from the GUI. There can be up to eight groups active/configured for one session.
 
