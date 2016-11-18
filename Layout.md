@@ -11,7 +11,7 @@ The image below shows the GUI in use. Each group of buttons or settings are in a
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/allActive.jpg)
 
-- **Group Buttons:** These are the buttons that determine what groups are considered enabled(White), disabled(White but not clickable) or active(Green). One group corresponds to one pulse configuration that is going to be sent out from the GUI. There can be up to eight groups active/configured for one session.
+- **Group Buttons:** These are the buttons that determine what groups are considered enabled(white), disabled(white but not clickable) or active(green). One group corresponds to one pulse configuration that is going to be sent out from the GUI. There can be up to eight groups active/configured for one session.
 
 - **Electrode Buttons:** These buttons control what state the electrode is going to be in for the stimulation process. The electrodes have a default state of disabled(white) with the possibility to be configured as ground(black), or stimulator(red) electrodes. Electrodes states are stored per each of the groups.
 
