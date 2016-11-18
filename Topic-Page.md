@@ -1,4 +1,4 @@
-This page gives more in depth explanations and examples of each of the buttons highlighted in the layout page
+This page gives more in depth explanations and examples of each button/setting highlighted in the layout page.
 
 ## Electrodes
 Each electrode has a certain letter and number corresponding to it from A-H and 1-6. From this point forward if specific electrodes will be referenced by their label (ex. A1 or C5).
