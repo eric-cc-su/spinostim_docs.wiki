@@ -17,9 +17,9 @@ The image below shows the GUI in use. Each group of buttons or settings are in a
 
 - **Pulse Settings:** These settings control the different variables needed in creating a pulse to be sent. Each group has its own respective pulse settings.
 
-- **Reset Button:** This button resets everything to their default values, and disables all buttons
+- **Reset Button:** This button resets everything to their default values, and disables all buttons.
 
-- **Stop Button:** This button will kill the process immediately and return to the state prior to clicking the run button
+- **Stop Button:** This button will kill the process immediately and return to the state prior to clicking the run button.
 
 - **Run Button:** This button sends all of the enabled groups and their respective settings to generate pulses and set the electrodes. Error checking is run here before any values are actually sent from the GUI.
 
