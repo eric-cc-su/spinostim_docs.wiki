@@ -1,10 +1,13 @@
 Following the layout page will be pages for each topic:
-* Electrodes
+## Electrodes
     * Stimulator, Ground
-* Groups
+## Groups
     * Activating, De-activating, editing
-* Settings
+## Settings
+    ### Pulse Settings
+    ### Global Settings
     * The settings can be broken up into their own pages if needed (amplitude, pulse width, charge balancing)
-* Error Checking
-* Run
-* Reset
+## Error Checking
+## Run/Stop
+## Reset
+## Charge Balancing
