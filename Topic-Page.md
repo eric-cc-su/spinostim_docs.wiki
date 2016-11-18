@@ -8,6 +8,7 @@ Following the layout page will be pages for each topic:
 ### Pulse Settings
 ### Global Settings
 ## Error Checking
-## Run/Stop
+## Run
+## Stop
 ## Reset
 ## Charge Balancing
