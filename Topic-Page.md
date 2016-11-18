@@ -4,9 +4,9 @@ Following the layout page will be pages for each topic:
 ## Groups
     * Activating, De-activating, editing
 ## Settings
-    ### Pulse Settings
-    ### Global Settings
-    * The settings can be broken up into their own pages if needed (amplitude, pulse width, charge balancing)
+       * The settings can be broken up into their own pages if needed (amplitude, pulse width, charge balancing)
+### Pulse Settings
+### Global Settings
 ## Error Checking
 ## Run/Stop
 ## Reset
