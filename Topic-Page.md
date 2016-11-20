@@ -40,5 +40,10 @@ Please note that a group will retain its settings even if it is disabled by clic
 ## Run
 ## Stop
 ## Reset
+The reset button functionality is closely tied into the [group buttons](#groups). The reset button will reset all pulse settings, global settings and electrode configurations. When there is an active group when the reset button is clicked the settings for that active group will be reset. However, if there are no active groups and the reset button is clicked the user will be asked if they want to reset all group and must click yes or no in order to continue (shown below). 
+
+![](https://github.com/eric-cc-su/spinostim_docs/blob/master/promptForReset.JPG)
+
+This functionality allows a user to either choose the group they want to reset or just start fresh and reset all of the groups.
 
 ## Charge Balancing
