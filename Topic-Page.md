@@ -35,9 +35,24 @@ Please note that a group will retain its settings even if it is disabled by clic
 ## Settings
        * The settings can be broken up into their own pages if needed (amplitude, pulse width, charge balancing)
 ### Pulse Settings
+The pulse settings apply to each individual group and must be set separately from group to group. 
+- **Pulse Width**
+- **Amplitude**
+- **Number of Pulses**
+- **Polarity**
+- **Pulse Interval**
+- **Intrapulse Interval**
+- **Group Delay**
+- **Enforce Charge Balancing**
+
 ### Global Settings
+The global settings apply to all groups and only need to be set once.
+- **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time.
+
 ## Error Checking
 ## Run
+The "Run" button will perform error checking and execute the active groups with the global settings, pulse settings, and electrode configurations. Any detected errors will result in a popup dialogue, preventing execution. 
+
 ## Stop
 ## Reset
 The reset button functionality is closely tied into the [group buttons](#groups). The reset button will reset all pulse settings, global settings and electrode configurations. When there is an active group when the reset button is clicked the settings for that active group will be reset. However, if there are no active groups and the reset button is clicked the user will be asked if they want to reset all group and must click yes or no in order to continue (shown below). 
