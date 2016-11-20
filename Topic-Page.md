@@ -13,9 +13,25 @@ Once there is an active group the electrode can be clicked on, which will change
 
 Another important thing to keep in mind is that every electrode can be a stimulator, but not every electrode can be a ground electrode. When an electrode is set to be a stimulator there are corresponding electrodes that will only have the ability to be set as a stimulator or ground electrode but not both. In some cases there will be electrodes that will not even be able to be set at all. 
 
-
 ## Groups
-    * Activating, De-activating, editing
+Every group consists of pulse settings, and electrode configurations that apply to just that group. The group buttons shown in the picture below begin all disabled. 
+
+![](https://github.com/eric-cc-su/spinostim_docs/blob/master/disabledGroupButtons.jpg)
+
+There is a checkbox below each of the group buttons which will allow it to be enabled and thus clickable (shown below).
+
+![](https://github.com/eric-cc-su/spinostim_docs/blob/master/oneEnabledGroupButton.JPG)
+
+When the checkbox corresponding to a group is clicked and the group is enabled that means that group's configurations will be sent when the run button is pressed. To edit a group, the group button for that group must be clicked. When that button is clicked it will turn green (see Group #1 below) signifying that the group is active. 
+
+![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1Active.JPG)
+
+Only one group can be active at a time meaning that only one group can be edited at any given time. When more than one group is enabled, the active group can be changed among only those enabled groups and the display of the pulse settings and electrode configurations will be updated according to the group that is active. In the image below Group #1 is active and Group #2 and Group #4 are enabled meaning all three of the group configurations will be sent out when the run button is clicked.
+
+![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1ActiveMultipleEnabled.jpg)
+
+Please note that a group will retain its settings even if it is disabled by clicking the corresponding checkbox for that group.
+
 ## Settings
        * The settings can be broken up into their own pages if needed (amplitude, pulse width, charge balancing)
 ### Pulse Settings
@@ -24,4 +40,5 @@ Another important thing to keep in mind is that every electrode can be a stimula
 ## Run
 ## Stop
 ## Reset
+
 ## Charge Balancing
