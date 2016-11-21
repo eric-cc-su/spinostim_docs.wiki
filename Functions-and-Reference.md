@@ -1,4 +1,4 @@
-This page gives more in depth explanations and examples of each button/setting highlighted in the layout page.
+This page gives in-depth explanations and examples of each button/setting highlighted in the layout page.
 
 ## Electrodes
 Each electrode has a label with a letter value from A-H and number value from 1-6 (e.g. A1, C5). We will reference electrodes by their labels for the rest of the documentation.
@@ -7,14 +7,14 @@ When a group is activated, the electrodes are all disabled by default (see below
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/defaultElectrodes.JPG)
 
-Once there is an active group the electrode can be clicked on, which will change their state (and they will display a certain color corresponding to that state). When an electrode is going to be a stimulator it is depicted in the GUI by the electrode turning red, whereas if an electrode is going to be a ground electrode it will be turn black in the GUI. This is shown below where electrodes B5 and B6 are stimulators and A5 is a ground electrode.
+Selecting an active group will allow you to change the state of the electrodes. Clicking an electrode button will cycle through the electrode's possible states as a stimulator (red), ground (black), or inactive (white). Electrodes B5 and B6 below have been selected as stimulators and electrode A5 has been selected as a ground.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodesSet.JPG)
 
-Another important thing to keep in mind is that every electrode can be a stimulator, but not every electrode can be a ground electrode. When an electrode is set to be a stimulator there are corresponding electrodes that will only have the ability to be set as a stimulator or ground electrode but not both. In some cases there will be electrodes that will not even be able to be set at all. 
+An important thing to keep in mind is that every electrode can be a stimulator, but not every electrode can be a ground electrode. Setting an electrode as a stimulator limits certain corresponding electrodes to become only a stimulator or only a ground. In some cases, certain electrodes cannot be activated at all.
 
 ## Groups
-Every group consists of pulse settings, and electrode configurations that apply to just that group. The group buttons shown in the picture below begin all disabled. 
+Every group consists of pulse settings and electrode configurations that apply solely to that group. When the GUI is first started, or when everything has been reset, all groups are disabled as shown below.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/disabledGroupButtons.jpg)
 
