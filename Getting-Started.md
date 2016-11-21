@@ -4,7 +4,7 @@ This page gives step by step instructions to prepare a pulse profile, add a seco
 
 ## Preparing a pulse profile
 When opening the GUI the screen shown [here](Layout#default-gui-screen) will be the starting point.  
-1) Enable and activate a group by clicking the checkbox underneath the group button and clicking the group button itself.
+1) Enable and activate a group by clicking the checkbox underneath the group button and clicking the group button itself. Activated groups will have a solid white button to indicate that it is available to view and edit. Clicking on an activated group will change its button to solid green, indicating that you are currently viewing and editing that group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1Active.JPG)
 
