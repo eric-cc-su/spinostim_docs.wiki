@@ -62,8 +62,10 @@ Some important things to note:
 The "Run" button will perform error checking and execute the active groups with the global settings, pulse settings, and electrode configurations. Any detected errors will result in a popup dialogue, preventing execution. 
 
 ## Stop
+The "Stop" button will kill any running stimulation and return the GUI to the previous point before the "Run" button was pressed. Before stopping the process, there will be a prompt to ask if the user really wants to stop the running process. If yes then the process will be terminated but otherwise it will continue to run as expected.
+
 ## Reset
-The reset button functionality is closely tied into the [group buttons](#groups). The reset button will reset all pulse settings, global settings and electrode configurations. When there is an active group when the reset button is clicked the settings for that active group will be reset. However, if there are no active groups and the reset button is clicked the user will be asked if they want to reset all group and must click yes or no in order to continue (shown below). 
+The "Reset" button functionality is closely tied into the [group buttons](#groups). The reset button will reset all pulse settings, global settings and electrode configurations. When there is an active group when the reset button is clicked the settings for that active group will be reset. However, if there are no active groups and the reset button is clicked the user will be asked if they want to reset all group and must click yes or no in order to continue (shown below). 
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/promptForReset.JPG)
 
