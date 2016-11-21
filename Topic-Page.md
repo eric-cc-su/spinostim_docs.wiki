@@ -50,7 +50,7 @@ The global settings apply to all groups and only need to be set once.
 - **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time.
 
 ## Error Checking
-In order to ensure that user-defined settings will not cause issues, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values, or that requirements are meant for configuring and running electrode groups. These checks will be triggered when the run button is clicked or when the start error checking button is pressed. In the case of the start error checking button only the group that is active will have error checking applied it.
+In order to ensure that user-defined settings will not cause issues, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values, or that requirements are meant for configuring and running electrode groups. These checks will be triggered when the run button is clicked or when the start error checking button is pressed. In the case of the start error checking button only the group that is active will have error checking applied to it.
 
 Some important things to note:
 - Settings are limited to a maximum amplitude of 10.20 milliamps
