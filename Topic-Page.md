@@ -50,7 +50,13 @@ The global settings apply to all groups and only need to be set once.
 - **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time.
 
 ## Error Checking
-In order to ensure that user-defined settings will not cause issues, there are checks in place to notify the user and stop the execution of a misconfigured group.
+In order to ensure that user-defined settings will not cause issues, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values, or that requirements are meant for configuring and running electrode groups.
+
+Some important things to note:
+- Settings are limited to a maximum amplitude of 10.20 milliamps
+- Settings are limited to a maximum time of 6553.5 milliseconds
+- Electrode groups require at least 1 ground electrode and between 1 to 4 stimulating electrodes to run.
+- The pulse interval minimum needs to be the sum of the pulse width values and the intrapulse interval.
 
 ## Run
 The "Run" button will perform error checking and execute the active groups with the global settings, pulse settings, and electrode configurations. Any detected errors will result in a popup dialogue, preventing execution. 
