@@ -50,6 +50,8 @@ The global settings apply to all groups and only need to be set once.
 - **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time.
 
 ## Error Checking
+In order to ensure that user-defined settings will not cause issues, there are checks in place to notify the user and stop the execution of a misconfigured group.
+
 ## Run
 The "Run" button will perform error checking and execute the active groups with the global settings, pulse settings, and electrode configurations. Any detected errors will result in a popup dialogue, preventing execution. 
 
