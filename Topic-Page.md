@@ -36,14 +36,14 @@ Please note that a group will retain its settings even if it is disabled by clic
        * The settings can be broken up into their own pages if needed (amplitude, pulse width, charge balancing)
 ### Pulse Settings
 The pulse settings apply to each individual group and must be set separately from group to group. 
-- **Pulse Width**
-- **Amplitude**
-- **Number of Pulses**
-- **Polarity**
-- **Pulse Interval**
-- **Intrapulse Interval**
-- **Group Delay**
-- **Enforce Charge Balancing**
+- **Pulse Width**: This sets the duration of the pulse in milliseconds. There are separate fields for the positive and negative durations.
+- **Amplitude**: This sets the amplitude of the pulse in milliamps. There are separate fields for the positive and negative amplitudes.
+- **Number of Pulses**: This sets the number of pulses executed in one cycle.
+- **Polarity**: This sets the polarity of the paddle with options for positive and negative.
+- **Pulse Interval**: This sets the time interval between the positive peaks of each pulse.
+- **Intrapulse Interval**: This sets the time interval between the positive and negative peaks within one pulse.
+- **Group Delay**: This sets the time delay between the execution of each group.
+- **Enforce Charge Balancing**: When selected, this enforces charge balancing before the group is executed.
 
 ### Global Settings
 The global settings apply to all groups and only need to be set once.
