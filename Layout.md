@@ -1,33 +1,33 @@
 ## Default GUI Screen
 
-Shown below is the default screen when first opening the GUI. This same screen also be the one that will be restored after a reset. At this point there are no active settings or buttons and all values are set to their default values.
+Shown below is the default screen when the GUI is first opened or when all groups have been reset. At this point, there are no active settings or buttons and all values are set to their default values.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/defaultScreen.jpg)
 
 
 ## GUI In Use
 
-The image below shows the GUI in use. Each group of buttons or settings are in a colored box which is shown by the [legend](#legend). 
+The image below shows the GUI in use. Button or settings groups are marked by colored boxes, indicated by the [legend](#legend). 
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/allActive.jpg)
 
-- [**Group Buttons:**](Topic-Page#groups) These are the buttons that determine what groups are considered enabled(white), disabled(white but not clickable) or active(green). One group corresponds to one pulse configuration that is going to be sent out from the GUI. There can be up to eight groups active/configured for one session.
+- [**Group Buttons:**](Topic-Page#groups) These are the buttons that determine what groups are considered enabled (white), disabled (white but not clickable) or active (green). Each group represents a pulse profile that will be configured on the paddle. There can be up to eight groups active/configured for one session.
 
-- [**Electrode Buttons:**](Topic-Page#electrodes) These buttons control what state the electrode is going to be in for the stimulation process. The electrodes have a default state of disabled(white) with the possibility to be configured as ground(black), or stimulator(red) electrodes. Electrodes states are stored per each of the groups.
+- [**Electrode Buttons:**](Topic-Page#electrodes) These buttons control what state each electrode will be in for the stimulation process. The electrodes have a default state of disabled (white) with the possibility to be configured as ground (black), or stimulator (red) electrodes. Clicking an electrode button repeatedly will cycle through these states and electrode states are stored separately for each group. For safety and implementation reasons, some electrodes may not be available in certain configurations and clicking an electrode button may not cycle through all three states.
 
 - [**Global settings:**](Topic-Page#global-settings) These settings are set once and are applied to every group.
 
-- [**Pulse Settings:**](Topic-Page#pulse-settings) These settings control the different variables needed in creating a pulse to be sent. Each group has its own respective pulse settings.
+- [**Pulse Settings:**](Topic-Page#pulse-settings) These settings control the different variables needed to create a pulse profile. Each group has its own set of pulse settings and these settings need to be set individually for each group.
 
-- [**Reset Button:**](Topic-Page#reset) This button resets everything to their default values, and disables all buttons.
+- [**Reset Button:**](Topic-Page#reset) This button resets everything to their default values, deactivates all groups, and disables all buttons.
 
-- [**Stop Button:**](Topic-Page#stop) This button will kill the process immediately and return to the state prior to clicking the run button.
+- [**Stop Button:**](Topic-Page#stop) This button will kill the execution process immediately. No settings or groups are deleted or reset. 
 
-- [**Run Button:**](Topic-Page#run) This button sends all of the enabled groups and their respective settings to generate pulses and set the electrodes. Error checking is run here before any values are actually sent from the GUI.
+- [**Run Button:**](Topic-Page#run) This button runs error checking on all active groups, configures the paddle with all of the active groups' settings and begins stimulation on the paddle. 
 
-- [**Error Checking Button:**](Topic-Page#error-checking) This button applies error checking to all of the groups to ensure there are no invalid settings being sent.
+- [**Error Checking Button:**](Topic-Page#error-checking) This button applies error checking immediately to all of the active groups to ensure that all groups are configured correctly. Errors will be presented in a popup message window, otherwise, a "No errors" message will be given.
 
-- [**Balance Charges Button:**](Topic-Page#charge-balancing) This button applies the charge balancing algorithm regardless of whether charge balancing is enforced (Pulse Settings option) or not. This will ensure .1% precision of (negative pulse width * negative amplitude)/(positive pulse width * positive amplitude) by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
+- [**Balance Charges Button:**](Topic-Page#charge-balancing) This button applies the charge balancing algorithm immediately, regardless of whether or not the user has selected "enable charge balancing" in the group's pulse settings. This ensures .1% precision for `(negative pulse width * negative amplitude)/(positive pulse width * positive amplitude)` by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
 
 
 ## Legend 
