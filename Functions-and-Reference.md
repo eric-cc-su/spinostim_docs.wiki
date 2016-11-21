@@ -1,9 +1,9 @@
 This page gives more in depth explanations and examples of each button/setting highlighted in the layout page.
 
 ## Electrodes
-Each electrode has a certain letter and number corresponding to it from A-H and 1-6. From this point forward if specific electrodes will be referenced by their label (ex. A1 or C5).
+Each electrode has a label with a letter value from A-H and number value from 1-6 (e.g. A1, C5). We will reference electrodes by their labels for the rest of the documentation.
 
-When the GUI is first started and a group is activated the electrodes are in their default state: disabled (see below).
+When a group is activated, the electrodes are all disabled by default (see below).
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/defaultElectrodes.JPG)
 
