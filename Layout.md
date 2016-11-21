@@ -28,7 +28,9 @@ The image below shows the GUI in use. Button or settings groups are marked by co
 - [**Error Checking Button:**](Topic-Page#error-checking) This button applies error checking immediately to all of the active groups to ensure that all groups are configured correctly. Errors will be presented in a popup message window, otherwise, a "No errors" message will be given.
 
 - [**Balance Charges Button:**](Topic-Page#charge-balancing) This button applies the charge balancing algorithm immediately, regardless of whether or not the user has selected "enable charge balancing" in the group's pulse settings. This ensures .1% precision for 
+
 ```(negative pulse width * negative amplitude)/(positive pulse width * positive amplitude)```
+
 by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
 
 
