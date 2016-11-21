@@ -16,16 +16,16 @@ When opening the GUI the screen shown [here](Layout#default-gui-screen) will be 
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodes.JPG)
 
-4) Set the pulse settings starting with the positive pulse width all the way to the "enforce charge balancing" checkbox. In this case, enforce charge balancing will be checked meaning that when the run button is clicked the amplitudes and pulse widths will be rounded accordingly based on the polarity of the pulse. (If a user wants to apply charge balancing before running the program then the next step is to click "balances charges now".) Please note "group delay" is 0 because no group has been set other than the single active group.
+4) Configure the pulse settings, starting with the positive pulse width and ending with the "enforce charge balancing" checkbox. In this case, "enforce charge balancing" is checked so the amplitudes and pulse widths are rounded accordingly based on the polarity of the pulse when the "run" button is clicked. If you want to apply charge balancing before running the program, then you should click "balances charges now". Please note that "group delay" is set to 0 because no group has been set other than the single active group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/pulseSettingsSet.JPG)
 
-5) To ensure that there are no errors in the configuration for the active group click "start error checking". This can return multiple different errors but for this example the "no errors" message box is shown (see below).
+5) To ensure that there are no errors in the group configuration, click "start error checking". This can return multiple errors but in this case, the message window indicates "no errors" (see below).
 
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/noErrors.JPG)
 
-6) After verifying that there are no errors with the pulse profile there are two options: click run to send the active group or follow steps 1-5 for another group (to enable another group to be sent for stimulation). Hitting the run button will also rerun error checking and enforce charge balancing (due to checkbox being checked in this example). Adding another group will allow a new pulse profile to be created. The image below shows what a final pulse profile looks like for one group.
+6) After verifying that there are no errors with the pulse profile you have two options: click "run" to execute the active group or follow steps 1-5 to configure more groups for stimulation. Hitting the run button will also rerun error checking and enforce charge balancing, if selected, for each new group. The image below shows what a final pulse profile looks like for one group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/settingsApplied.JPG)
 
