@@ -1,18 +1,18 @@
 # How to use the GUI
 
-This page gives step by step instructions on how to prepare a pulse profile, then how to add a second pulse profile, and finally how to error check, charge balance and then finally run the created pulse profiles.
+This page gives step by step instructions to prepare a pulse profile, add a second pulse profile, error check, charge balance and run the created pulse profiles.
 
 ## Preparing a pulse profile
 When opening the GUI the screen shown [here](Layout#default-gui-screen) will be the starting point.  
-1) Enable and activate a group by clicking the checkbox that corresponds to the group and then click the group button.
+1) Enable and activate a group by clicking the checkbox underneath the group button and clicking the group button itself.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1Active.JPG)
 
-2) Configure all global settings. Currently, this is just configuring the number of cycles which is applied to every group.
+2) Configure all global settings. Currently, the only global setting is the number of cycles applied to every group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/globalSettings.JPG)
 
-3) Determine which electrodes are stimulator electrodes and which are ground electrodes for the pulse profile and set them accordingly.
+3) Determine which electrodes are stimulator electrodes and which are ground electrodes for the pulse profile and set them accordingly. Click an electrode button once to make it a stimulator, and one more time to make it a ground. Clicking an electrode button a third time will reset it to be unused. Stimulators are marked as red and grounds are marked as black. If clicking on an electrode does not allow you to change its usage or skips the stimulator phase, then the electrode cannot be used for safety and implementation reasons.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodes.JPG)
 
