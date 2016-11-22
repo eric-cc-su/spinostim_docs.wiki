@@ -72,3 +72,4 @@ The "Reset" button functionality is closely tied into the [group buttons](#group
 This functionality allows a user to either choose the group they want to reset or just start fresh and reset all of the groups.
 
 ## Charge Balancing
+This ensures .1% precision for (negative pulse width * negative amplitude)/(positive pulse width * positive amplitude) by rounding either positive pulse width and amplitude or negative pulse width and amplitude. ***Complete this section***
