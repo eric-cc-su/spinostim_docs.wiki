@@ -74,4 +74,4 @@ This functionality allows a user to either choose the group they want to reset o
 ## Charge Balancing
 It may be necessary to ensure that the pulse widths and amplitudes are properly balanced. The GUI provides options to enforce and execute charge balancing at will or at run time to make sure a group is properly configured. Charge balancing ensures .1% precision for `(negative pulse width * negative amplitude)/(positive pulse width * positive amplitude)` by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
 
-The "Balance Charges Now" button will immediately balance charges when clicked. If you want to wait until run time to balance charges, the "Enforce Charge Balancing" checkbox for each group will make sure that charges are balanced for the selected groups when the pulse settings are run.
+The "Balance Charges Now" button will immediately balance charges for the active group when clicked. If you want to wait until run time to balance charges, the "Enforce Charge Balancing" checkbox for each group will make sure that charges are balanced for the selected groups when the pulse settings are run.
