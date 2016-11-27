@@ -38,16 +38,16 @@ Please note that a group will retain its settings even if it is disabled by clic
 The pulse settings apply to each individual group and must be set separately from group to group. 
 - **Pulse Width**: This sets the duration of the pulse in milliseconds. There are separate fields for the positive and negative duration.
 - **Amplitude**: This sets the amplitude of the pulse in milliamps. There are separate fields for the positive and negative amplitudes.
-- **Number of Pulses**: This sets the number of pulses executed in one cycle. The range of values that this can be set to is 1 to 255.
+- **Number of Pulses**: This sets the number of pulses executed in one cycle. The range of values that this can be set to is 1 to 65535.
 - **Polarity**: This sets the polarity of the paddle with options for positive and negative.
-- **Pulse Interval**: This sets the time interval between the positive peaks of each pulse. The pulse interval cannot exceed a value of 6553.5 and must be greater than or equal the sum of intrapulse interval, and the positive and negative pulse width.
-- **Intrapulse Interval**: This sets the time interval between the positive and negative peaks within one pulse.
+- **Pulse Interval**: This sets the time interval between the positive peaks of each pulse. The pulse interval cannot exceed a value of 65535 us and must be greater than or equal the sum of interpulse interval, and the positive and negative pulse width.
+- **Interpulse Interval**: This sets the time interval between the positive and negative peaks within one pulse.
 - **Group Delay**: This sets the time delay between the execution of each group.
 - **Enforce Charge Balancing**: When selected, this enforces charge balancing before the group is executed.
 
 ### Global Settings
 The global settings apply to all groups and only need to be set once.
-- **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time.
+- **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time. There is also a continuous option for the number of cycles which will allow the groups to be cycled through until the stop button is pressed.
 
 ## Error Checking
 In order to ensure that user-defined settings will not cause issues, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values, or that requirements are meant for configuring and running electrode groups. These checks will be triggered when the run button is clicked or when the start error checking button is pressed. In the case of the start error checking button only the group that is active will have error checking applied to it.
