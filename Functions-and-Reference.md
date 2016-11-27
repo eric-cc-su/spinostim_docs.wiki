@@ -47,7 +47,7 @@ The pulse settings apply to each individual group and must be set separately fro
 
 ### Global Settings
 The global settings apply to all groups and only need to be set once.
-- **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time. There is also a continuous option for the number of cycles which will allow the groups to be cycled through until the stop button is pressed.
+- **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time. There is also a continuous option for the number of cycles which will allow the groups to be cycled through until the stop button is pressed. Please note that when the continuous button is pressed the number of cycles spinbox will be disabled.
 
 ## Error Checking
 In order to ensure that user-defined settings will not cause issues, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values, or that requirements are meant for configuring and running electrode groups. These checks will be triggered when the run button is clicked or when the start error checking button is pressed. In the case of the start error checking button only the group that is active will have error checking applied to it.
@@ -62,7 +62,7 @@ Some important things to note:
 The "Run" button will perform error checking and execute the active groups with the global settings, pulse settings, and electrode configurations. Any detected errors will result in a popup dialogue, preventing execution. 
 
 ## Stop
-The "Stop" button will kill any running stimulation and return the GUI to the previous point before the "Run" button was pressed. Before stopping the process, there will be a prompt to ask if the user really wants to stop the running process. If yes then the process will be terminated but otherwise it will continue to run as expected.
+The "Stop" button will kill any running stimulation and return the GUI to the previous point before the "Run" button was pressed. This button will also be how to break out of the continuous number of cycles.
 
 ## Reset
 The "Reset" button functionality is closely tied into the [group buttons](#groups). The reset button will reset all pulse settings, global settings and electrode configurations. When there is an active group when the reset button is clicked the settings for that active group will be reset. However, if there are no active groups and the reset button is clicked the user will be asked if they want to reset all group and must click yes or no in order to continue (shown below). 
