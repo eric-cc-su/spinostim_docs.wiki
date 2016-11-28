@@ -1,9 +1,9 @@
 # How to use the GUI
 
-This page gives step by step instructions to prepare a pulse profile, add a second pulse profile, error check, charge balance and run the created pulse profiles.
+This page gives step by step instructions to prepare a pulse profile, add a second pulse profile, error check, charge balance and run the created pulse profiles. If there are any questions regarding what any of the buttons do or are used for please see the [**Functions and Reference**](Functions-and-Reference) page.
 
 ## Preparing a pulse profile
-When opening the GUI the screen shown [here](Layout#default-gui-screen) will be the starting point.  
+When opening the GUI, the screen shown [here](Layout#default-gui-screen) will be the starting point.  
 1) Enable and activate a group by clicking the checkbox underneath the group button and clicking the group button itself. Activated groups will have a solid white button to indicate that it is available to view and edit. Clicking on an activated group will change its button to solid green, indicating that you are currently viewing and editing that group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1Active.JPG)
@@ -25,7 +25,9 @@ When opening the GUI the screen shown [here](Layout#default-gui-screen) will be 
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/noErrors.JPG)
 
-6) After verifying that there are no errors with the pulse profile you have two options: click "run" to execute the active group or follow steps 1-5 to configure more groups for stimulation. Hitting the run button will also rerun error checking and enforce charge balancing, if selected, for each new group. The image below shows what a final pulse profile looks like for one group.
+6) After verifying that there are no errors with the pulse profile you have two options: click "run" to execute the active group or follow steps 1-5 to configure more groups for stimulation. Hitting the run button will also rerun error checking and enforce charge balancing, if selected, for each new group. Please note that you must have an FTDI cable plugged in when clicking the run button. For more details on that please click [here](Functions-and-Reference#run).
+
+The image below shows what a final pulse profile looks like for one group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/settingsApplied.JPG)
 
