@@ -59,7 +59,11 @@ Some important things to note:
 - The pulse interval minimum needs to be the sum of the pulse width values and the intrapulse interval.
 
 ## Run
-The "Run" button will perform error checking and execute the active groups with the global settings, pulse settings, and electrode configurations. Any detected errors will result in a popup dialogue, preventing execution. 
+The "Run" button will perform a check to ensure the FTDI cable is detected, and then the standard error checking. When those checks come back that there are no errors detected the global settings and the enabled groups (with their respective pulse settings and electrode configurations) will be executed. Any detected errors will result in a popup dialogue, preventing execution. In the case of no FTDI cable being detected, there will be the expected pop up box with options to "retry" (default option) or "cancel" as seen below. 
+
+![](https://github.com/eric-cc-su/spinostim_docs/blob/master/runWithNoFTDI.JPG)
+
+The "retry" option will again attempt to detect an FTDI cable, and when it does it will continue to run as expected. The "cancel" option will return the user back to the main window but note that the "cancel" option should ONLY be used in the case of a plugged in cable not being detected.
 
 ## Stop
 The "Stop" button will kill any running stimulation and return the GUI to the previous point before the "Run" button was pressed. This button will also be how to break out of the continuous number of cycles.
