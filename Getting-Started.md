@@ -16,7 +16,7 @@ When opening the GUI, the screen shown [here](Layout#default-gui-screen) will be
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodes.JPG)
 
-4) Configure the pulse settings, starting with the positive pulse width and ending with the "enforce charge balancing" checkbox. In this case, "enforce charge balancing" is checked so the amplitudes and pulse widths are rounded accordingly based on the polarity of the pulse when the "run" button is clicked. If you want to apply charge balancing before running the program, then you should click "balances charges now". Please note that "group delay" is set to 0 because no group has been set other than the single active group.
+4) Configure the pulse settings, starting with the positive pulse width and ending with the "enforce charge balancing" checkbox. Please note that when entering any settings, if the enter button is pressed (instead of clicking the next setting to be edited) and there is an error with the value that was input two error boxes will pop up. In this case, "enforce charge balancing" is checked so the amplitudes and pulse widths are rounded accordingly based on the polarity of the pulse when the "run" button is clicked. If you want to apply charge balancing before running the program, then you should click "balances charges now". Please note that "group delay" is set to 0 because no group has been set other than the single active group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/pulseSettingsSet.JPG)
 
