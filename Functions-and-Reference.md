@@ -38,9 +38,9 @@ Please note that a group will retain its settings even if it is disabled by clic
 The pulse settings apply to each individual group and must be set separately from group to group. 
 - **Pulse Width**: This sets the duration of the pulse in milliseconds. There are separate fields for the positive and negative duration.
 - **Amplitude**: This sets the amplitude of the pulse in milliamperes. There are separate fields for the positive and negative amplitudes.
-- **Number of Pulses**: This sets the number of pulses executed in one cycle. The range of values that this can be set to is 1 to 65535.
+- **Number of Pulses**: This sets the number of pulses executed in one cycle. The range of values that this can be set to is from 1 to 65535.
 - **Polarity**: This sets the polarity of the paddle with options for positive and negative.
-- **Pulse Interval**: This sets the time interval between the positive peaks of each pulse. The pulse interval cannot exceed a value of 65535 us and must be greater than or equal the sum of interpulse interval, and the positive and negative pulse width.
+- **Pulse Interval**: This sets the time interval between the positive peaks of each pulse. The pulse interval cannot exceed a value of 65535 microseconds and must be greater than or equal the sum of interpulse interval, and the positive and negative pulse width.
 - **Interpulse Interval**: This sets the time interval between the positive and negative peaks within one pulse.
 - **Group Delay**: This sets the time delay between the execution of each group.
 - **Enforce Charge Balancing**: When selected, this enforces charge balancing before the group is executed.
@@ -50,30 +50,30 @@ The global settings apply to all groups and only need to be set once.
 - **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time. There is also a continuous option for the number of cycles which will allow the groups to be cycled through until the stop button is pressed. Please note that when the continuous button is pressed the number of cycles spinbox will be disabled.
 
 ## Error Checking
-In order to ensure that user-defined settings will not cause issues, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values, or that requirements are meant for configuring and running electrode groups. These checks will be triggered when the run button is clicked or when the start error checking button is pressed. In the case of the start error checking button only the group that is active will have error checking applied to it.
+In order to ensure that user-defined settings will not cause problems, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values, or that requirements are meant for configuring and running electrode groups. These checks will be triggered when the run button is clicked or when the start error checking button is pressed. In the case of the start error checking button only the group that is active will have error checking applied to it.
 
 Some important things to note:
-- Settings are limited to a maximum amplitude of 10.20 milliamps
+- Settings are limited to a maximum amplitude of 10.20 milliamperes
 - Settings are limited to a maximum time of 6553.5 milliseconds
 - Electrode groups require at least 1 ground electrode and between 1 to 4 stimulating electrodes to run.
 - The pulse interval minimum needs to be the sum of the pulse width values and the intrapulse interval.
 
 ## Run
-The "Run" button will perform a check to ensure the FTDI cable is detected, and then the standard error checking. When those checks come back that there are no errors detected, the global settings and the enabled groups (with their respective pulse settings and electrode configurations) will be executed. Any detected errors will result in a popup dialogue, preventing execution. In the case of no FTDI cable being detected, there will be the expected pop up box with options to "retry" (default option) or "cancel" as seen below. 
+The "Run" button will perform a check to ensure the FTDI cable is detected, and then the standard error checking. When no errors are detected, the global settings and the enabled groups (with their respective pulse settings and electrode configurations) will be executed. Any detected errors will result in a popup dialogue, preventing execution. In the case of no FTDI cable being detected, there will be a pop up box with options to "retry" (default option) or "cancel" as seen below. 
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/runWithNoFTDI.JPG)
 
-The "retry" option will again attempt to detect an FTDI cable, and when it does it will continue to run as expected. The "cancel" option will return the user back to the main window but note that the "cancel" option should be used in the case of a plugged in cable not being detected.
+The "retry" option will again attempt to detect an FTDI cable, and when it does it will continue to run as expected. The "cancel" option will return the user back to the main window. Note that the "cancel" option should be used in the case of a plugged in cable not being detected.
 
 ## Stop
-The "Stop" button will kill any running stimulation and return the GUI to the previous point before the "Run" button was pressed. This button will also be used to break out of the continuous number of cycles.
+The "Stop" button will end any running stimulation and return the GUI to the previous point before the "Run" button was pressed. This button will also be used to break out of the continuous number of cycles.
 
 ## Reset
-The "Reset" button functionality is closely tied into the [group buttons](#groups). The reset button will reset all pulse settings, global settings and electrode configurations. When there is an active group when the reset button is clicked the settings for that active group will be reset. However, if there are no active groups and the reset button is clicked the user will be asked if they want to reset all groups and must click yes or no in order to continue (shown below). 
+The "Reset" button functionality is closely tied into the [group buttons](#groups). The reset button will reset all pulse settings, global settings, and electrode configurations. When there is an active group when the reset button is clicked, the settings for that active group will be reset. However, if there are no active groups and the reset button is clicked the user will be asked if they want to reset all groups and must click yes or no in order to continue (shown below). 
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/promptForReset.JPG)
 
-This functionality allows a user to either choose the group they want to reset or just start fresh and reset all of the groups.
+This functionality allows a user to either choose the group they want to reset or start over and reset all of the groups.
 
 ## Charge Balancing
 It may be necessary to ensure that the pulse widths and amplitudes are properly balanced. The GUI provides options to enforce and execute charge balancing at will or at run time to make sure a group is properly configured. Charge balancing ensures .1% precision for `(negative pulse width * negative amplitude)/(positive pulse width * positive amplitude)` by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
