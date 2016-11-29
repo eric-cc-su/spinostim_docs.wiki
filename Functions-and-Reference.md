@@ -26,7 +26,7 @@ When the checkbox corresponding to a group is clicked and the group is enabled t
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1Active.JPG)
 
-Only one group can be active at a time meaning that only one group can be edited at any given time. When more than one group is enabled, the active group can be changed among only those enabled groups and the display of the pulse settings and electrode configurations will be updated according to the group that is active. In the image below Group #1 is active and Group #2 and Group #4 are enabled meaning all three of the group configurations will be sent out when the run button is clicked.
+Only one group can be active at a time meaning that only one group can be edited at any given time. When more than one group is enabled, the active group can be changed among only those enabled groups and the display of the pulse settings and electrode configurations will be updated according to the group that is active. In the image below, Group #1 is active and Group #2 and Group #4 are enabled meaning all three of the group configurations will be sent out when the run button is clicked.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1ActiveMultipleEnabled.jpg)
 
