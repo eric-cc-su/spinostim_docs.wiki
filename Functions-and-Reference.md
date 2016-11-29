@@ -66,7 +66,7 @@ The "Run" button will perform a check to ensure the FTDI cable is detected, and 
 The "retry" option will again attempt to detect an FTDI cable, and when it does it will continue to run as expected. The "cancel" option will return the user back to the main window but note that the "cancel" option should be used in the case of a plugged in cable not being detected.
 
 ## Stop
-The "Stop" button will kill any running stimulation and return the GUI to the previous point before the "Run" button was pressed. This button will also be how to break out of the continuous number of cycles.
+The "Stop" button will kill any running stimulation and return the GUI to the previous point before the "Run" button was pressed. This button will also be used to break out of the continuous number of cycles.
 
 ## Reset
 The "Reset" button functionality is closely tied into the [group buttons](#groups). The reset button will reset all pulse settings, global settings and electrode configurations. When there is an active group when the reset button is clicked the settings for that active group will be reset. However, if there are no active groups and the reset button is clicked the user will be asked if they want to reset all group and must click yes or no in order to continue (shown below). 
