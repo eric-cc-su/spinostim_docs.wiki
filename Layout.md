@@ -21,13 +21,13 @@ The image below shows the GUI in use. Button or settings groups are marked by co
 
 - [**Reset Button:**](Functions-and-Reference#reset) This button resets everything to their default values, deactivates all groups, and disables all buttons.
 
-- [**Stop Button:**](Functions-and-Reference#stop) This button will kill the execution process immediately. No settings or groups are deleted or reset. 
-
-- [**Run Button:**](Functions-and-Reference#run) This button runs error checking on all active groups, configures the paddle with all of the active groups' settings and begins stimulation on the paddle. 
-
 - [**Error Checking Button:**](Functions-and-Reference#error-checking) This button applies error checking immediately to all of the active groups to ensure that all groups are configured correctly. Errors will be presented in a popup message window, otherwise, a "No errors" message will be given.
 
 - [**Balance Charges Button:**](Functions-and-Reference#charge-balancing) This button applies the charge balancing algorithm immediately, regardless of whether or not the user has selected "enable charge balancing" in the group's pulse settings. This ensures .1% precision for `(negative pulse width * negative amplitude)/(positive pulse width * positive amplitude)` by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
+
+- [**Stop Button:**](Functions-and-Reference#stop) This button will end the execution process immediately. No settings or groups are deleted or reset. 
+
+- [**Run Button:**](Functions-and-Reference#run) This button runs error checking on all active groups, configures the paddle with all of the active groups' settings and begins stimulation on the paddle. 
 
 
 ## Legend 
