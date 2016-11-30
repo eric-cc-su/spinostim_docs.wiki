@@ -31,3 +31,12 @@ The image below shows what a final pulse profile looks like for one group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/settingsApplied.JPG)
 
+## Preparing a pulse profile using "continuous" feature
+
+There may be a case where running the pulse profile(s) for an undetermined amount of cycles is ideal. This is covered by the number of cycles "continuous" feature. When preparing a pulse profile using the continuous feature, follow the same steps listed above and during step 2 check the "continuous" checkbox as shown below.
+
+![](https://github.com/eric-cc-su/spinostim_docs/blob/master/continuous.JPG)
+
+After clicking the run button to begin stimulation, the stop button will be enabled and clickable on the GUI. When the stimulation is at a point where it can be stopped, click the stop button and the stimulation will end. The image below shows the prompt notifying the user that the continuous stimulation has been ended and the state of the system is returned to before the run button was clicked.
+
+** INSERT STOP CONTINUOUS PICTURE HERE**
