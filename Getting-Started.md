@@ -33,7 +33,7 @@ The image below shows what a final pulse profile looks like for one group.
 
 ## Preparing a pulse profile using "continuous" feature
 
-There may be a case where running the pulse profile(s) for an undetermined amount of cycles is ideal. This is covered by the number of cycles "continuous" feature. When preparing a pulse profile using the continuous feature, follow the same steps listed above and during step 2 check the "continuous" checkbox as shown below.
+There may be a case where running the pulse profile(s) for an undetermined amount of cycles is ideal. This is covered by the number of cycles "continuous" feature. When preparing a pulse profile using the continuous feature, follow the same steps listed above and during the global seting step, check the "continuous" checkbox as shown below.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/continuous.JPG)
 
