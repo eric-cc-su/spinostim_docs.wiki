@@ -66,7 +66,7 @@ The "Run" button will perform a check to ensure the FTDI cable is detected, and 
 
 The "retry" option will again attempt to detect an FTDI cable, and when it does it will continue to run as expected. Before selecting the "retry" option turn off the PCB, plug in the FTDI cable, power the PCB back on and hit retry. The "cancel" option will return the user back to the main window. Note that the "cancel" option should be used in the case of a plugged in cable not being detected.
 
-## Stop Continuous
+## Stop
 The "Stop Continuous" button will end any running stimulation that is using the "continuous" cycles feature and return the GUI to the previous point before the "Run" button was pressed.
 
 ## Reset
