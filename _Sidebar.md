@@ -1,6 +1,6 @@
-- [Home](Home)
-- [Layout](Layout)
-- [Functions and Reference](Functions-and-Reference)
+- **[Home](Home)**
+- **[Layout](Layout)**
+- **[Functions and Reference](Functions-and-Reference)**
     - [Electrodes](Functions-and-Reference#electrodes)
     - [Groups](Functions-and-Reference#groups)
     - [Settings](Functions-and-Reference#settings)
@@ -9,4 +9,4 @@
     - [Stop](Functions-and-Reference#stop)
     - [Reset](Functions-and-Reference#reset)
     - [Charge Balancing](Functions-and-Reference#charge-balancing)
-- [Getting Started](Getting-Started)
+- **[Getting Started](Getting-Started)**
