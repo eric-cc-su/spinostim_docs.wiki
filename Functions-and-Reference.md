@@ -54,9 +54,10 @@ In order to ensure that user-defined settings will not cause problems, there are
 
 Some important things to note:
 - Settings are limited to a maximum amplitude of 10.20 milliamperes
-- Settings are limited to a maximum time of 6553.5 milliseconds
+- Amplitudes and pulse widths cannot be 0.
+- The period needs to be greater than or equal to the sum of the pulse width values and the interpulse interval.
+- All timing settings are limited to a maximum value of 65535 microseconds. Due to the check previously listed only period can ever be equal to the maximum time. 
 - Electrode groups require at least 1 ground electrode and between 1 to 4 stimulating electrodes to run.
-- The pulse interval minimum needs to be the sum of the pulse width values and the intrapulse interval.
 
 ## Run
 The "Run" button will perform a check to ensure the FTDI cable is detected, and then the standard error checking. When no errors are detected, the global settings and the enabled groups (with their respective pulse settings and electrode configurations) will be executed. Any detected errors will result in a popup dialogue, preventing execution. In the case of no FTDI cable being detected, there will be a pop up box with options to "retry" (default option) or "cancel" as seen below. 
@@ -76,6 +77,6 @@ The "Reset" button functionality is closely tied into the [group buttons](#group
 This functionality allows a user to either choose the group they want to reset or start over and reset all of the groups.
 
 ## Charge Balancing
-It may be necessary to ensure that the pulse widths and amplitudes are properly balanced. The GUI provides options to enforce and execute charge balancing at will or at run time to make sure a group is properly configured. Charge balancing ensures .1% precision for `(negative pulse width * negative amplitude)/(positive pulse width * positive amplitude)` by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
+It may be necessary to ensure that the pulse widths and amplitudes are properly balanced. The GUI provides options to enforce and run charge balancing at will or at run time to make sure a group is properly configured. Charge balancing ensures .1% precision for `(negative pulse width * negative amplitude)/(positive pulse width * positive amplitude)` by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
 
 The "Balance Charges Now" button will immediately balance charges for the active group when clicked. If you want to wait until run time to balance charges, the "Enforce Charge Balancing" checkbox for each group will make sure that charges are balanced for the selected groups when the pulse settings are run.
