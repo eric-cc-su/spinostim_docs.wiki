@@ -40,7 +40,7 @@ The pulse settings apply to each individual group and must be set separately fro
 - **Amplitude**: This sets the amplitude of the pulse in milliamperes. There are separate fields for the positive and negative amplitudes.
 - **Number of Pulses**: This sets the number of pulses executed in one cycle. The range of values that this can be set to is from 1 to 65535.
 - **Polarity**: This sets the polarity of the paddle with options for positive and negative.
-- **Pulse Interval**: This sets the time interval between the positive peaks of each pulse. The pulse interval cannot exceed a value of 65535 microseconds and must be greater than or equal the sum of interpulse interval, and the positive and negative pulse width.
+- **Period**: This sets the time interval between the positive peaks of each pulse. The pulse interval cannot exceed a value of 65535 microseconds and must be greater than or equal the sum of interpulse interval, and the positive and negative pulse width.
 - **Interpulse Interval**: This sets the time interval between the positive and negative peaks within one pulse.
 - **Group Delay**: This sets the time delay between the execution of each group.
 - **Enforce Charge Balancing**: When selected, this enforces charge balancing before the group is executed.
