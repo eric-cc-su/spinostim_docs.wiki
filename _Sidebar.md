@@ -1,5 +1,7 @@
 - **[Home](Home)**
 - **[Layout](Layout)**
+    - [Default GUI Screen](Layout#default-gui-screen)
+    - [GUI In Use](Layout#gui-in-use)
 - **[Functions and Reference](Functions-and-Reference)**
     - [Electrodes](Functions-and-Reference#electrodes)
     - [Groups](Functions-and-Reference#groups)
