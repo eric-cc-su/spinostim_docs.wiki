@@ -38,7 +38,7 @@ Please note that a group will retain its settings even if it is disabled by clic
 The pulse settings apply to each individual group and must be set separately from group to group. 
 - **Pulse Width**: This sets the duration of the pulse in milliseconds. There are separate fields for the positive and negative duration.
 - **Amplitude**: This sets the amplitude of the pulse in milliamperes. There are separate fields for the positive and negative amplitudes.
-- **Number of Pulses**: This sets the number of pulses executed in one cycle. The range of values that this can be set to is from 1 to 65535.
+- **Number of Periods**: This sets the number of periods executed in one cycle. The range of values that this can be set to is from 1 to 65535.
 - **Polarity**: This sets the first pulse’s polarity in the period with options for positive and negative.
 - **Period**: This sets the time interval between the positive peaks of each pulse. The pulse interval cannot exceed a value of 65535 microseconds and must be greater than or equal the sum of interpulse interval, and the positive and negative pulse width.
 - **Interpulse Interval**: This sets the time interval between the positive and negative peaks within one pulse.
