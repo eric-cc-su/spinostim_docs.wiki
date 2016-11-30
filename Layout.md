@@ -11,6 +11,9 @@ The image below shows the GUI in use. Button or settings groups are marked by co
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/allActive.jpg)
 
+## Legend 
+![](https://github.com/eric-cc-su/spinostim_docs/blob/master/legendForAllActive.jpg)
+
 - [**Global settings:**](Functions-and-Reference#global-settings) These settings are set once and are applied to every group.
 
 - [**Pulse Settings:**](Functions-and-Reference#pulse-settings) These settings control the different variables needed to create a pulse profile. Each group has its own set of pulse settings and these settings need to be set individually for each group.
@@ -28,7 +31,3 @@ The image below shows the GUI in use. Button or settings groups are marked by co
 - [**Stop Button:**](Functions-and-Reference#stop) This button will end the execution process immediately. No settings or groups are deleted or reset. 
 
 - [**Run Button:**](Functions-and-Reference#run) This button runs error checking on all active groups, configures the paddle with all of the active groups' settings and begins stimulation on the paddle. 
-
-
-## Legend 
-![](https://github.com/eric-cc-su/spinostim_docs/blob/master/legendForAllActive.jpg)
