@@ -39,4 +39,4 @@ There may be a case where running the pulse profile(s) for an undetermined amoun
 
 After clicking the run button to begin stimulation, the stop button will be enabled and clickable on the GUI. When the stimulation is at a point where it can be stopped, click the stop button and the stimulation will end. The image below shows the prompt notifying the user that the continuous stimulation has been ended and the state of the system is returned to before the run button was clicked.
 
-** INSERT STOP CONTINUOUS PICTURE HERE**
+![](https://github.com/eric-cc-su/spinostim_docs/blob/master/continuousCycles.jpg)
