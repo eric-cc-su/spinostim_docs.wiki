@@ -74,6 +74,8 @@ The "Reset" button functionality is closely tied into the [group buttons](#group
 This functionality allows a user to either choose the group they want to reset or start over and reset all of the groups.
 
 ## Charge Balancing
-It may be necessary to ensure that the pulse widths and amplitudes are properly balanced. The GUI provides options to enforce and run charge balancing at will or at run time to make sure a group is properly configured. Charge balancing ensures .1% precision for `(negative pulse width * negative amplitude)/(positive pulse width * positive amplitude)` by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
+It may be necessary to ensure that the pulse widths and amplitudes are properly balanced. The GUI provides options to enforce and run charge balancing at will or at run time to make sure a group is properly configured. Charge balancing ensures 0.1% precision for the difference in total charge emitted in the positive and negative sections of the pulse. Total charge emitted is the product of pulse duration and pulse amplitude. The pulse selected by the polarity determines which pulse is the one to balance with (i.e. positive polarity means the positive amplitude and duration will be unchanged). Charge balancing can be summarized like this:
 
-The "Balance Charges Now" button will immediately balance charges for the active group when clicked. If you want to wait until run time to balance charges, the "Enforce Charge Balancing" checkbox for each group will make sure that charges are balanced for the selected groups when the pulse settings are run.
+`0.999 < (positivePulseWidth * positiveAmplitude) / (negativePulseWidth * negativeAmplitude) <= 1.001`
+
+The "Balance Charges Now" button will immediately balance charges for the active group when clicked. If it is desirable to wait until runtime to balance charges, the "Enforce Charge Balancing" checkbox for each groups will make sure that charges are balanced for the selected groups when the pulse settings are run.
