@@ -17,11 +17,11 @@ When opening the GUI, the starting point will be the ["Default GUI Screen"](Layo
 
     ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodes.JPG)
 
-4. Configure the pulse settings, starting with the positive pulse width and ending with the "enforce charge balancing" checkbox. Please note that when entering any settings, if the enter button is pressed (instead of clicking the next setting to be edited) and there is an error with the value that was input two error boxes will pop up. In this case, "enforce charge balancing" is checked so the amplitudes and pulse widths are rounded accordingly based on the polarity of the pulse when the "run" button is clicked. If you want to apply charge balancing before running the program, then you should click "balances charges now". Please note that "group delay" is set to 0 because no group has been set other than the single active group.
+4. Configure the pulse settings, starting with the positive pulse width and ending with the "Enforce Charge Balancing" checkbox. Please note that when entering any settings, if the enter button is pressed (instead of clicking the next setting to be edited) and the input value is out of range, or there is an error with the value, two error boxes will pop up. In this case, "Enforce Charge Balancing" is checked so the amplitudes and pulse widths are updated accordingly based on the polarity of the pulse when the "Run" button is clicked. In this case, since "Positive Polarity" has been selected, the Negative Duration and Amplitude may be changed. If charge balancing needs to be applied before running the program, then the "Balances Charges Now" button should be clicked. Please note that "Group Delay" is set to 0 because no group has been set other than the single active group. In the case of more than one active group, a Group Delay is probably desirable.
 
     ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/pulseSettingsSet.JPG)
 
-5. To ensure that there are no errors in the group configuration, click "start error checking". This can return multiple errors but in this case, the message window indicates "no errors" (see below).
+5. To ensure that there are no errors in the group configuration, click "start error checking". This may return multiple errors, but in this case, the message window indicates "no errors" (see below). If there are multiple errors, then multiple boxes will pop up.
 
     ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/noErrors.JPG)
 
