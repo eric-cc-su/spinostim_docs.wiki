@@ -25,7 +25,7 @@ When opening the GUI, the starting point will be the ["Default GUI Screen"](Layo
 
     ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/noErrors.JPG)
 
-6. After verifying that there are no errors with the pulse profile you have two options: click "run" to execute the active group or follow steps 1-5 to configure more groups for stimulation. Hitting the run button will also rerun error checking and enforce charge balancing, if selected, for each new group. Please note that you must have an FTDI cable plugged in when clicking the run button. For more details on that please refer to the section [run](Functions-and-Reference#run) on the Functions and Reference page.
+6. After verifying that there are no errors with the pulse profile there are two options: click "Run" to execute the active group or follow steps 1-5 to configure more groups for stimulation. Pressing the "Run" button will also perform error checking and enforce charge balancing, if selected, for each new group. Please note that an FTDI cable must be plugged in when clicking the "Run" button. For more details on that please refer to the [Run](Functions-and-Reference#run) subsection of the [Functions and Reference](Functions-and-Reference) page.
 
     The image below shows what a final pulse profile looks like for one group.
 
