@@ -1,10 +1,10 @@
 # How to use the GUI
 
-This page gives step by step instructions to prepare a pulse profile, add a second pulse profile, error check, charge balance and run the created pulse profiles. If there are any questions regarding what any of the buttons do or are used for please see the [**Functions and Reference**](Functions-and-Reference) page.
+This page gives step by step instructions to prepare a pulse profile, add a second pulse profile, check for errors, balance charges, and run the created pulse profiles. For questions regarding the buttons and their functionality, please refer to the [**Functions and Reference**](Functions-and-Reference) page.
 
 ## Preparing a pulse profile
-When opening the GUI, the starting point will be the [default gui screen](Layout#default-gui-screen) shown on the Layout page.  
-1) Enable and activate a group by clicking the checkbox underneath the group button and clicking the group button itself. Activated groups will have a solid white button to indicate that it is available to view and edit. Clicking on an activated group will change its button to solid green, indicating that you are currently viewing and editing that group.
+When opening the GUI, the starting point will be the ["Default GUI Screen"](Layout#default-gui-screen) shown on the Layout page.  
+1) Enable and activate a group by clicking the checkbox underneath the group button and then clicking the group button itself. Activated groups will have a solid white button to indicate that it is available to view and edit. Clicking on an activated group will change its button to solid green, indicating that its settings are displayed and the group is available for editing.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1Active.JPG)
 
