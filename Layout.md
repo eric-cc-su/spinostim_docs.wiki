@@ -1,3 +1,5 @@
+This section highlights the GUI when it is in its default state and when it is ready to a communicate a pulse profile state.
+
 ## Default GUI Screen
 
 Shown below is the default screen when the GUI is first opened or when all groups have been reset. At this point, there are no active settings or buttons and all values are set to their default values.
