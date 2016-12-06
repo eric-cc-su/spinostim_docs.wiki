@@ -8,7 +8,6 @@
     - [Settings](Functions-and-Reference#settings)
     - [Error Checking](Functions-and-Reference#error-checking)
     - [Run](Functions-and-Reference#run)
-    - [Stop](Functions-and-Reference#stop)
     - [Reset](Functions-and-Reference#reset)
     - [Charge Balancing](Functions-and-Reference#charge-balancing)
 - **[Getting Started](Getting-Started)**
