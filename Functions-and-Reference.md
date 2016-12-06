@@ -11,7 +11,7 @@ Selecting an active group will allow electrode states to be changed. Clicking an
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodesSet.JPG)
 
-An important thing to keep in mind is that every electrode can be a stimulator, but not every electrode can be a ground electrode. Setting an electrode as a stimulator limits certain corresponding electrodes to become only a stimulator or only a ground. In some cases, certain electrodes cannot be activated at all.
+It is important to note that every electrode can be a stimulator, but not every electrode can be a ground electrode. Setting an electrode as a stimulator prevent certain other electrodes from functioning as stimulators as well. This is a built-in function, and invalid configurations are not permitted. In some cases, electrodes cannot be activated at all.
 
 ## Groups
 Every group consists of pulse settings and electrode configurations that apply solely to that group. When the GUI is first started, or when everything has been reset, all groups are disabled as shown below.
