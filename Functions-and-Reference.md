@@ -47,7 +47,7 @@ The pulse settings apply to each individual group and must be set separately fro
 
 ### Global Settings
 The global settings apply to all groups and only need to be set once.
-- **Number of Cycles:** One cycle is when all active groups are executed. This sets the number of cycles that are executed at run time. There is also a continuous option for the number of cycles which will allow the groups to be cycled through until the stop button is pressed. Please note that when the continuous button is pressed the number of cycles spinbox will be disabled.
+- **Number of Cycles:** All active groups are executed in one cycle. Each group individually runs the number of times specified by "Number of Periods". This sets the number of cycles that are executed at run time.
 
 ## Error Checking
 In order to ensure that user-defined settings will not cause problems, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values, or that requirements are meant for configuring and running electrode groups. These checks will be triggered when the run button is clicked or when the start error checking button is pressed. In the case of the start error checking button only the group that is active will have error checking applied to it.
