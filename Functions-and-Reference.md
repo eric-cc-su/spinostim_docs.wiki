@@ -37,11 +37,11 @@ Please note that a group will retain its settings even if it is disabled by clic
 ### Pulse Settings
 The pulse settings apply to each individual group and must be set separately from group to group. 
 - **Pulse Width**: This sets the duration of the pulse in milliseconds. There are separate fields for the positive and negative duration.
-- **Amplitude**: This sets the amplitude of the pulse in milliamperes. There are separate fields for the positive and negative amplitudes.
-- **Number of Periods**: This sets the number of periods executed in one cycle. The range of values that this can be set to is from 1 to 65535.
+- **Amplitude**: This sets the amplitude of the pulse in milliamperes. There are separate fields for the positive and negative amplitudes. The acceptable range of amplitude values is from 0.04 to 10.20mA. Values will automatically be rounded down to the nearest multiple of 0.04mA. Please note that this means 0.03mA will be rounded to 0.00mA, not 0.04mA.
+- **Number of Periods**: This sets the number of periods executed in one cycle. This value can be set within the range of 1 to 65535, inclusive.
 - **Polarity**: This sets the second pulse’s polarity in the period with options for positive and negative.
-- **Period**: This sets the time interval between the positive peaks of each pulse. The pulse interval cannot exceed a value of 65535 microseconds and must be greater than or equal the sum of interpulse interval, and the positive and negative pulse width.
-- **Interpulse Interval**: This sets the time interval between the positive and negative peaks within one pulse.
+- **Period**: This sets the time interval between the positive peaks of each pulse. The pulse interval cannot exceed a value of 65535 microseconds and must be greater than, or equal to, the sum of the interpulse interval, positive pulse width, and negative pulse width. The difference between the period and the sum of the aforementioned values will be a delay between consecutive pulses in the same group.
+- **Interpulse Interval**: This sets the time interval between the falling edge of the positive peak and the falling edge of the negative peak in the same pulse in the case of positive polarity. Here, we use falling edge to describe the edge that decreases in value from 0 to a negative value. For negative polarity, this is the delay between the rising edge of the negative peak and the rising edge of the positive peak.
 - **Group Delay**: This sets the time delay between the execution of each group.
 - **Enforce Charge Balancing**: When selected, this enforces charge balancing before the group is executed.
 
