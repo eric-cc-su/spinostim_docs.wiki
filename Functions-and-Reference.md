@@ -66,11 +66,6 @@ The "Run" button will perform a check to ensure the FTDI cable is detected, and 
 
 The "Retry" option will again attempt to detect an FTDI cable, and when it does it will continue to run as expected. Before selecting the "Retry" option turn off the PCB, plug in the FTDI cable, power the PCB back on and press "Retry". The "Cancel" option will return the user back to the main window. Note that the "Cancel" option should be used in the case where a cable is plugged in, but not detected.
 
-## Stop
-The "Stop Continuous" button will end any running stimulation that is using the "continuous" cycles feature and return the GUI to the previous point before the "Run" button was pressed. 
-
-Please note that the "Stop Continuous" button will only become enabled when the continuous number of cycles box is checked, and the run button is clicked.
-
 ## Reset
 The "Reset" button functionality is closely tied into the [group buttons](#groups). The reset button will reset all pulse settings, global settings, and electrode configurations. When there is an active group when the reset button is clicked, the settings for that active group will be reset. However, if there are no active groups and the reset button is clicked the user will be asked if they want to reset all groups and must click yes or no in order to continue (shown below). 
 
