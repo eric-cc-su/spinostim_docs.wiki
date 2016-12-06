@@ -28,7 +28,7 @@ The image below shows the GUI in use. Button or settings groups are marked by co
 
 - [**Error Checking Button:**](Functions-and-Reference#error-checking) This button applies error checking immediately to all of the active groups to ensure that all groups are configured correctly. Errors will be presented in a popup message window, otherwise, a message indicating that there are no errors will be shown.
 
-- [**Balance Charges Button:**](Functions-and-Reference#charge-balancing) This button applies the charge balancing algorithm immediately, regardless of whether or not the user has selected "enable charge balancing" in the group's pulse settings. This ensures .1% precision for `(negative pulse width * negative amplitude)/(positive pulse width * positive amplitude)` by rounding either positive pulse width and amplitude or negative pulse width and amplitude.
+- [**Balance Charges Button:**](Functions-and-Reference#charge-balancing) This button applies the charge balancing algorithm immediately, regardless of whether or not the user has selected "enable charge balancing" in the group's pulse settings. Please see the [Charge Balancing](Functions-and-Reference#charge-balancing) section for details about the algorithm.
 
 - [**Stop Button:**](Functions-and-Reference#stop) This button will end the execution process when the continuous number of cycles feature is selected (via checkbox in global settings). No settings or groups are deleted or reset. 
 
