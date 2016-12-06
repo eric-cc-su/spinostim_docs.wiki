@@ -50,17 +50,17 @@ The global settings apply to all groups and only need to be set once.
 - **Number of Cycles:** All active groups are executed in one cycle. Each group individually runs the number of times specified by "Number of Periods". This sets the number of cycles that are executed at run time.
 
 ## Error Checking
-In order to ensure that user-defined settings will not cause problems, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values, or that requirements are meant for configuring and running electrode groups. These checks will be triggered when the run button is clicked or when the start error checking button is pressed. In the case of the start error checking button only the group that is active will have error checking applied to it.
+In order to ensure that user-defined settings will not cause problems, there are checks in place to notify the user and stop the execution of a misconfigured group. Error checks include making sure values do not exceed maximum or minimum values and ensuring requirements are met for configuring and running electrode groups. These checks will be triggered when the "Run" button is clicked or when the "Start Error Checking" button is pressed. In the case of the "Start Error Checking" button, only the group that is active will be checked for errors.
 
 Some important things to note:
 - Settings are limited to a maximum amplitude of 10.20 milliamperes
 - Amplitudes and pulse widths cannot be 0.
 - The period needs to be greater than or equal to the sum of the pulse width values and the interpulse interval.
-- All timing settings are limited to a maximum value of 65535 microseconds. Due to the check previously listed only period can ever be equal to the maximum time. 
+- All timing settings are limited to a maximum value of 65535 microseconds. Due to the previous condition, only period can ever be equal to the maximum time. 
 - Electrode groups require at least 1 ground electrode and between 1 to 4 stimulating electrodes to run.
 
 ## Run
-The "Run" button will perform a check to ensure the FTDI cable is detected, and then the standard error checking. When no errors are detected, the global settings and the enabled groups (with their respective pulse settings and electrode configurations) will be executed. Any detected errors will result in a popup dialogue, preventing execution. In the case of no FTDI cable being detected, there will be a pop up box with options to "retry" (default option) or "cancel" as seen below. 
+The "Run" button will perform a check to ensure the FTDI cable is detected, and then perform standard error checking. When no errors are detected, the global settings and the enabled groups (with their respective pulse settings and electrode configurations) will be executed. Any detected errors will result in a popup dialogue, preventing execution. In the case that no FTDI cable is detected, there will be a popup window with options to "retry" (default option) or "cancel" as seen below. 
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/runWithNoFTDI.JPG)
 
