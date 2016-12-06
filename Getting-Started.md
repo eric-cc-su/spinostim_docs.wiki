@@ -4,19 +4,20 @@ This page gives step by step instructions to prepare a pulse profile, add a seco
 
 ## Preparing a pulse profile
 When opening the GUI, the starting point will be the ["Default GUI Screen"](Layout#default-gui-screen) shown on the Layout page.  
-1) Enable and activate a group by clicking the checkbox underneath the group button and then clicking the group button itself. Activated groups will have a solid white button to indicate that it is available to view and edit. Clicking on an activated group will change its button to solid green, indicating that its settings are displayed and the group is available for editing.
+
+1. Enable and activate a group by clicking the checkbox underneath the group button and then clicking the group button itself. Activated groups will have a solid white button to indicate that it is available to view and edit. Clicking on an activated group will change its button to solid green, indicating that its settings are displayed and the group is available for editing.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1Active.JPG)
 
-2) Configure all global settings. Currently, the only global setting is the number of cycles applied to every group.
+2. Configure all global settings. Currently, the only global setting is the number of cycles applied to every group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/globalSettings.JPG)
 
-3) Determine which electrodes are stimulator electrodes and which are ground electrodes for the pulse profile and set them accordingly. Click an electrode button once to make it a stimulator, and one more time to make it a ground. Clicking an electrode button a third time will reset it to be unused. Stimulators are marked as red and grounds are marked as black. If clicking on an electrode does not allow you to change its usage or skips the stimulator phase, then the electrode cannot be used for safety and implementation reasons.
+3. Determine which electrodes are stimulator electrodes and which are ground electrodes for the pulse profile and set them accordingly. Click an electrode button once to make it a stimulator, and one more time to make it a ground. Clicking an electrode button a third time will reset it to its unused state. Stimulators are marked as red and grounds are marked as black. If clicking on an electrode does not allow you to change its usage or skips the stimulator phase, then the electrode cannot be used in that role.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodes.JPG)
 
-4) Configure the pulse settings, starting with the positive pulse width and ending with the "enforce charge balancing" checkbox. Please note that when entering any settings, if the enter button is pressed (instead of clicking the next setting to be edited) and there is an error with the value that was input two error boxes will pop up. In this case, "enforce charge balancing" is checked so the amplitudes and pulse widths are rounded accordingly based on the polarity of the pulse when the "run" button is clicked. If you want to apply charge balancing before running the program, then you should click "balances charges now". Please note that "group delay" is set to 0 because no group has been set other than the single active group.
+4. Configure the pulse settings, starting with the positive pulse width and ending with the "enforce charge balancing" checkbox. Please note that when entering any settings, if the enter button is pressed (instead of clicking the next setting to be edited) and there is an error with the value that was input two error boxes will pop up. In this case, "enforce charge balancing" is checked so the amplitudes and pulse widths are rounded accordingly based on the polarity of the pulse when the "run" button is clicked. If you want to apply charge balancing before running the program, then you should click "balances charges now". Please note that "group delay" is set to 0 because no group has been set other than the single active group.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/pulseSettingsSet.JPG)
 
