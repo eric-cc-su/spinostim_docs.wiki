@@ -7,30 +7,29 @@ When opening the GUI, the starting point will be the ["Default GUI Screen"](Layo
 
 1. Enable and activate a group by clicking the checkbox underneath the group button and then clicking the group button itself. Activated groups will have a solid white button to indicate that it is available to view and edit. Clicking on an activated group will change its button to solid green, indicating that its settings are displayed and the group is available for editing.
 
-![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1Active.JPG)
+    ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/groupButtonG1Active.JPG)
 
 2. Configure all global settings. Currently, the only global setting is the number of cycles applied to every group.
 
-![](https://github.com/eric-cc-su/spinostim_docs/blob/master/globalSettings.JPG)
+    ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/globalSettings.JPG)
 
 3. Determine which electrodes are stimulator electrodes and which are ground electrodes for the pulse profile and set them accordingly. Click an electrode button once to make it a stimulator, and one more time to make it a ground. Clicking an electrode button a third time will reset it to its unused state. Stimulators are marked as red and grounds are marked as black. If clicking on an electrode does not allow you to change its usage or skips the stimulator phase, then the electrode cannot be used in that role.
 
-![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodes.JPG)
+    ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodes.JPG)
 
 4. Configure the pulse settings, starting with the positive pulse width and ending with the "enforce charge balancing" checkbox. Please note that when entering any settings, if the enter button is pressed (instead of clicking the next setting to be edited) and there is an error with the value that was input two error boxes will pop up. In this case, "enforce charge balancing" is checked so the amplitudes and pulse widths are rounded accordingly based on the polarity of the pulse when the "run" button is clicked. If you want to apply charge balancing before running the program, then you should click "balances charges now". Please note that "group delay" is set to 0 because no group has been set other than the single active group.
 
-![](https://github.com/eric-cc-su/spinostim_docs/blob/master/pulseSettingsSet.JPG)
+    ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/pulseSettingsSet.JPG)
 
-5) To ensure that there are no errors in the group configuration, click "start error checking". This can return multiple errors but in this case, the message window indicates "no errors" (see below).
+5. To ensure that there are no errors in the group configuration, click "start error checking". This can return multiple errors but in this case, the message window indicates "no errors" (see below).
 
+    ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/noErrors.JPG)
 
-![](https://github.com/eric-cc-su/spinostim_docs/blob/master/noErrors.JPG)
+6. After verifying that there are no errors with the pulse profile you have two options: click "run" to execute the active group or follow steps 1-5 to configure more groups for stimulation. Hitting the run button will also rerun error checking and enforce charge balancing, if selected, for each new group. Please note that you must have an FTDI cable plugged in when clicking the run button. For more details on that please refer to the section [run](Functions-and-Reference#run) on the Functions and Reference page.
 
-6) After verifying that there are no errors with the pulse profile you have two options: click "run" to execute the active group or follow steps 1-5 to configure more groups for stimulation. Hitting the run button will also rerun error checking and enforce charge balancing, if selected, for each new group. Please note that you must have an FTDI cable plugged in when clicking the run button. For more details on that please refer to the section [run](Functions-and-Reference#run) on the Functions and Reference page.
+    The image below shows what a final pulse profile looks like for one group.
 
-The image below shows what a final pulse profile looks like for one group.
-
-![](https://github.com/eric-cc-su/spinostim_docs/blob/master/settingsApplied.JPG)
+    ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/settingsApplied.JPG)
 
 ## Preparing a pulse profile using "continuous" feature
 
