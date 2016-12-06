@@ -7,7 +7,7 @@ When a group is activated, the electrodes are all disabled by default (see below
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/defaultElectrodes.JPG)
 
-Selecting an active group will allow you to change the state of the electrodes. Clicking an electrode button will cycle through the electrode's possible states as a stimulator (red), ground (black), or inactive (white). Electrodes B5 and B6 below have been selected as stimulators and electrode A5 has been selected as a ground.
+Selecting an active group will allow electrode states to be changed. Clicking an electrode button will cycle through the electrode's possible states as a stimulator (red), ground (black), or inactive (white). Electrodes B5 and B6 below have been selected as stimulators and electrode A5 has been selected as a ground.
 
 ![](https://github.com/eric-cc-su/spinostim_docs/blob/master/electrodesSet.JPG)
 
