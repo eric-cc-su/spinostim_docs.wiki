@@ -22,7 +22,7 @@ The image below shows the GUI in use. Button or settings groups are marked by co
 
 - [**Group Buttons:**](Functions-and-Reference#groups) These are the buttons that determine what groups are considered enabled (white), disabled (white but not clickable) or active (green). Each group represents a pulse profile that will be configured on the paddle. There can be up to eight groups active/configured for one session.
 
-- [**Reset Button:**](Functions-and-Reference#reset) This button resets everything to their default values, deactivates all groups, and disables all buttons.
+- [**Reset Button:**](Functions-and-Reference#reset) If no group is active (green), then this button resets everything to their default values, deactivates all groups, and disables all buttons. However, if a group is active and the corresponding group button is green, pressing the reset button will only reset settings for that particular group.
 
 - [**Electrode Buttons:**](Functions-and-Reference#electrodes) These buttons control what state each electrode will be in for the stimulation process. The electrodes have a default state of disabled (white) with the possibility to be configured as ground (black), or stimulator (red) electrodes. Clicking an electrode button repeatedly will cycle through these states and electrode states are stored separately for each group. For safety and implementation reasons, some electrodes may not be available in certain configurations and clicking an electrode button may not cycle through all three states.
 
